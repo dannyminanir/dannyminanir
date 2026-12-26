@@ -57,9 +57,6 @@
 | Project | Description | Tech |
 |--------|-------------|------|
 | [🌐 Portfolio](https://final-portfolio-eight-iota.vercel.app/) | Personal developer portfolio | TypeScript, React |
-| [📋 TrackMission](https://github.com/dannyminanir/TrackMission) | Full-stack mission tracking system | TypeScript, React |
-| [🔧 MissionBackend](https://github.com/dannyminanir/MissionBackend) | REST API backend for mission system | TypeScript, Node.js |
-| [🎒 MissionTrack Frontend](https://github.com/dannyminanir/MissionTrack-Frontend) | Frontend for mission tracking app | TypeScript, React |
 | [📱 Menyalo App](https://github.com/dannyminanir/menyaloapp) | Web application project | TypeScript |
 
 ---
